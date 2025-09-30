@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Kadaccom</title>
+    <link rel="stylesheet" href="login.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-home"></i>
+                <span>Kadaccom</span>
+            </div>
+            <nav>
+                <ul class="nav-link">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="#property">Properties</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn btn-primary" id="loginBtn">Login</button>
+                <a href="signup.html"><button class="btn" id="registerBtn">Register</button></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="auth-section">
+        <h2>Login to Your Account</h2>
+        <p>Welcome back! Enter your details to continue.</p>
+
+        <form action="#" method="post" class="auth-form">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required />
+
+            <button type="submit">Login</button>
+
+            <p class="auth-link">
+                Don’t have an account? <a href="signup.html">Sign Up</a>
+            </p>
+        </form>
+        <div class="login-body">
+            <div class="demo-accounts">
+                <h3 style="margin-bottom: 15px; color: var(--primary);">Demo Accounts</h3>
+
+                <div class="demo-account" data-account="tenant">
+                    <div class="account-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="account-info">
+                        <h3>Tenant Account</h3>
+                        <p>Browse and rent properties in Kaduna</p>
+                    </div>
+                </div>
+
+                <div class="demo-account" data-account="homeowner">
+                    <div class="account-icon">
+                        <i class="fas fa-house-user"></i>
+                    </div>
+                    <div class="account-info">
+                        <h3>Homeowner Account</h3>
+                        <p>List and manage your properties</p>
+                    </div>
+                </div>
+
+                <div class="demo-account" data-account="agent">
+                    <div class="account-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="account-info">
+                        <h3>Agent Account</h3>
+                        <p>Manage multiple properties for clients</p>
+                    </div>
+                </div>
+            </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kadaccom</h3>
+                    <p>Your trusted platform for finding and listing properties in Kaduna state.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="#property">Properties</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Housing Road, Kaduna</li>
+                        <li><i class="fas fa-phone"></i> +234 810 000 0000</li>
+                        <li><i class="fas fa-envelope"></i> info@kadaccom.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2023 Kadaccom Portal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

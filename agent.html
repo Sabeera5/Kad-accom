@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agent Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-home"></i>
+                <span>Kadaccom</span>
+            </div>
+            <nav>
+                <ul class="nav-link">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="#property">Properties</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons"><a href="home.html">
+                    <button class="btn btn-primary" id="loginBtn">Log out</button></a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div id="agent-dashboard" class="dashboard-content">
+                <h2>Agent Dashboard</h2>
+                <div class="card">
+                    <h3>Agent Statistics</h3>
+                    <div style="display: flex; justify-content: space-around; text-align: center; margin: 20px 0;">
+                        <div>
+                            <h4>12</h4>
+                            <p>Listed Properties</p>
+                        </div>
+                        <div>
+                            <h4>8</h4>
+                            <p>Active Listings</p>
+                        </div>
+                        <div>
+                            <h4>4</h4>
+                            <p>Properties Rented</p>
+                        </div>
+                        <div>
+                            <h4>92%</h4>
+                            <p>Response Rate</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>Manage Properties</h3>
+                    <p>As an agent, you can manage multiple properties on behalf of homeowners.</p>
+                    <button class="btn btn-primary" style="margin-top: 15px;">Add New Property</button>
+                </div>
+                
+                <div class="card">
+                    <h3>Client Inquiries</h3>
+                    <div style="border: 1px solid #eee; border-radius: 4px; padding: 15px; margin: 10px 0;">
+                        <h4>Inquiry for Modern Apartment in Barnawa</h4>
+                        <p><strong>From:</strong> John Doe - johndoe@email.com</p>
+                        <p><strong>Message:</strong> I'm interested in viewing this property. When is it available?</p>
+                        <button class="btn" style="margin-top: 10px;">Reply</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kadaccom</h3>
+                    <p>Your trusted platform for finding and listing properties in Kaduna state.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="#property">Properties</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Housing Road, Kaduna</li>
+                        <li><i class="fas fa-phone"></i> +234 810 000 0000</li>
+                        <li><i class="fas fa-envelope"></i> info@kadaccom.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2023 Kadaccom Portal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
